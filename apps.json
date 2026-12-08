@@ -1,6 +1,6 @@
 {
-  "store_version": 1,
-  "store_url": "https://link-tai-apk-tt-store-moi-nhat.apk",
+  "store_version": 5,
+  "store_url": "https://github.com/hoiquanvn/TT-Shop/releases/download/4.1/app-release.apk",
   "apps": [
     
     {
@@ -8,10 +8,11 @@
       "category": "Truyền hình",
       "iconUrl": "https://i.ibb.co/pjkq0R5N/fptplay.png",
       "imageUrl": "https://i.ibb.co/tpQ5ZrHB/noidungvtv.png",
-      "packageName": "vn.vtv.vtvgov",
+      "packageName": "vn.vtv.vtvgotv",
       "versionCode": "12.6.29",
       "description": "Ứng dụng xem TV trực tuyến.",
-      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/12.6.29/vtvgo.apk"
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/12.6.29/vtvgo.apk",
+      "apksUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/12.6.29/VTVH96.apks"
     },
     {
       "title": "TV360 (Bản Nặng)",
