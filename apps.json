@@ -2,7 +2,7 @@
   "store_version": 5,
   "store_url": "https://github.com/hoiquanvn/TT-Shop/releases/download/4.1/app-release.apk",
   "apps": [
-    
+
     {
       "title": "VTVgo",
       "category": "Truyền hình",
@@ -363,14 +363,14 @@
       "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/4/KB.apk"
     },
     {  
-      "title": "TAV Store",
+      "title": "Cập Nhật Mới TAV Store",
       "category": "Ứng Dụng TAV",
       "iconUrl": "https://i.ibb.co/mrbCSzXJ/logo-TAV.jpg",
       "imageUrl": "https://i.ibb.co/mrbCSzXJ/logo-TAV.jpg",
-      "packageName": "com.tt.store",
-      "versionCode": "2.0",
+      "packageName": "com.tt.capnhat",
+      "versionCode": "4.0",
       "description": "Kho Ứng Dụng",
-      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/2.0/app-debug.apk"
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/4.1/app-release.apk"
     },
     {
       "title": "Giọng Nói TAV",
