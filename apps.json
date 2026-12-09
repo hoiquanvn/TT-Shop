@@ -340,7 +340,9 @@
       "packageName": "com.imoulife.pad",
       "versionCode": "1.8.0",
       "description": "Quan sát Cammera",
-      "downloadUrl": ""
+      "downloadUrl": "",
+      "apksUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.1/ImouLife.apks"
+      
     },
     {
       "title": "Yoosee",
