@@ -15,6 +15,17 @@
       "apksUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/12.6.29/VTVGo.apks"
     },
     {
+      "title": "VTVgo (Bản Nhẹ)",
+      "category": "Truyền hình",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/fptplay.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidungvtv.png",
+      "packageName": "vn.vtv.vtvgotv",
+      "versionCode": "13.12.29",
+      "description": "Ứng dụng xem TV trực tuyến.",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/12.6.29/vtvgo.apk",
+      "apksUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/12.6.29/VTVH96.apks"
+    },
+    {
       "title": "TV360 (Bản Nặng)",
       "category": "Truyền hình",
       "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/tv360.jpg",
