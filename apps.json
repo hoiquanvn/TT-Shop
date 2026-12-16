@@ -258,14 +258,14 @@
       "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.0.2/luxubu.apk"
     },
     {
-      "title": "Hong TV (Bản Nặng)",
+      "title": "Home TV",
       "category": "Tivi Ngoại Tuyến",
-      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logo-hongtv.png",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidung-hogtv.png",
+      "iconUrl": "https://github.com/hoiquanvn/TT-Shop/blob/main/images/home%20tivi.png",
+      "imageUrl": "https://github.com/hoiquanvn/TT-Shop/blob/main/images/noidung-hometv.png",
       "packageName": "com.example.hongtv",
-      "versionCode": "4.0",
-      "description": "Xem Bóng Đá Miễn Phí",
-      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/4.0/hongtv.apk"
+      "versionCode": "3.21",
+      "description": "Xem Truyền Hình Miễn Phí",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/3.21/home.tv.apk"
     },
   {
       "title": "VietPlay TV",
@@ -312,6 +312,16 @@
       "versionCode": "99.9.9",
       "description": "Xem Truyền Hình Cơ Bản",
       "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/99.9.9/HSTIVI_2.6.apk"
+    },
+    {
+      "title": "Hong TV (Bản Nặng)",
+      "category": "Tivi Ngoại Tuyến",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logo-hongtv.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidung-hogtv.png",
+      "packageName": "com.example.hongtv",
+      "versionCode": "4.0",
+      "description": "Xem Bóng Đá Miễn Phí",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/4.0/hongtv.apk"
     },
     {
       "title": "Hong TV (Bản Mới)",
