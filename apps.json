@@ -257,16 +257,6 @@
       "description": "Xem Bóng Đá Miễn Phí",
       "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.0.2/luxubu.apk"
     },
-    {
-      "title": "Home TV",
-      "category": "Tivi Ngoại Tuyến",
-      "iconUrl": "https://github.com/hoiquanvn/TT-Shop/blob/main/images/home%20tivi.png",
-      "imageUrl": "https://github.com/hoiquanvn/TT-Shop/blob/main/images/noidung-hometv.png",
-      "packageName": "com.example.hongtv",
-      "versionCode": "3.21",
-      "description": "Xem Truyền Hình Miễn Phí",
-      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/3.21/home.tv.apk"
-    },
   {
       "title": "VietPlay TV",
       "category": "Tivi Ngoại Tuyến",
