@@ -149,14 +149,14 @@
     },
     
     {
-      "title": "Cho Phim",
+      "title": "Mam Phim",
       "category": "Phim Ảnh",
       "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/chophimlogo.png",
       "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidungchophim.png",
       "packageName": "com.chophim.tv",
       "versionCode": "1.0.5",
       "description": "Xem Phim Miễn Phí",
-      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.0.5/chophim.apk"
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.0.5/Mam.Phim.TV.1.0.0.com.media.tv.apk"
     },
     {
       "title": "Anibox Phim",
