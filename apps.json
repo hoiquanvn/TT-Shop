@@ -23,7 +23,7 @@
       "versionCode": "13.12.29",
       "description": "Ứng dụng xem TV trực tuyến.",
       "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/12.6.29/vtvgo.apk",
-      "apksUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/12.6.29/VTVgoH96.apks"
+      "apksUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/12.6.29/VTVgo-12.12.18.apks"
     },
     {
       "title": "TV360 (Bản Nặng)",
@@ -84,7 +84,8 @@
       "packageName": "net.fptplay.ottbox",
       "versionCode": "7.34.13",
       "description": "Ứng dụng xem TV trực tuyến.",
-      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/7.34.13/FPT.apk"
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/7.34.13/FPT.apk",
+      "apksUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/7.34.13/FPTPlay.apks"
     },
     {
       "title": "VieOn",
