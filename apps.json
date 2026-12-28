@@ -2,7 +2,6 @@
   "store_version": 4,
   "store_url": "Đã Có Bản Cập Nhật Mới",
   "apps": [
-
     {
       "title": "VTVgo",
       "category": "Truyền hình",
@@ -11,8 +10,8 @@
       "packageName": "vn.vtv.vtvgotv",
       "versionCode": "13.12.29",
       "description": "Ứng dụng xem TV trực tuyến.",
-      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/12.6.29/vtvgo.apk",
-      "apksUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/12.6.29/VTVGo.apks"
+      "downloadUrl": "",
+      "apksUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/12.6.29/VTVgo-12.12.18.apks"
     },
     {
       "title": "VTVgo (Bản Nhẹ)",
@@ -22,7 +21,7 @@
       "packageName": "vn.vtv.vtvgotv",
       "versionCode": "13.12.29",
       "description": "Ứng dụng xem TV trực tuyến.",
-      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/12.6.29/vtvgo.apk",
+      "downloadUrl": "",
       "apksUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/12.6.29/VTVgo-12.12.18.apks"
     },
     {
@@ -33,7 +32,7 @@
       "packageName": "com.viettel.tv360.tv",
       "versionCode": "6.2",
       "description": "Ứng dụng xem TV trực tuyến.",
-      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/6.2/tv360.apk",
+      "downloadUrl": "",
       "apksUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/6.2/TV360.apks"
     },
     {
@@ -97,7 +96,6 @@
       "description": "Ứng dụng xem TV trực tuyến.",
       "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/31.0.2/vieon.apk"
     },
-    
     {
       "title": "YouTube TV",
       "category": "Giải trí",
@@ -148,7 +146,6 @@
       "description": "Video Giải Trí ",
       "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/39.9.3/TikTok.Lite.39.9.3.apk"
     },
-    
     {
       "title": "Mam Phim",
       "category": "Phim Ảnh",
@@ -209,7 +206,7 @@
       "description": "Xem Phim Miễn Phí",
       "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.24.0/hiphim.apk"
     },
-     {
+    {
       "title": "NVC Phim",
       "category": "Phim Ảnh",
       "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logo-nvcphim.png",
@@ -258,7 +255,7 @@
       "description": "Xem Bóng Đá Miễn Phí",
       "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.0.2/luxubu.apk"
     },
-  {
+    {
       "title": "VietPlay TV",
       "category": "Tivi Ngoại Tuyến",
       "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/vietplaytv-logo.png",
@@ -276,7 +273,7 @@
       "description": "Xem Truyền Hình Cơ Bản",
       "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/2/TV365.2.apk"
     },
-     {
+    {
       "title": "TV365 (Bản Nặng)",
       "category": "Tivi Ngoại Tuyến",
       "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logo-365.png",
@@ -334,7 +331,6 @@
       "description": "Xem Bóng Đá Miễn Phí",
       "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1/TinhLaGi.apk"
     },
-
     {
       "title": "Ezviz TV",
       "category": "Xem Camera",
@@ -355,7 +351,6 @@
       "description": "Quan sát Cammera",
       "downloadUrl": "",
       "apksUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.1/ImouLife.apks"
-      
     },
     {
       "title": "Yoosee",
@@ -377,7 +372,7 @@
       "description": "Quan sát Cammera",
       "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/4/KB.apk"
     },
-    {  
+    {
       "title": "Cập Nhật Mới TAV Store",
       "category": "Ứng Dụng TAV",
       "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logo-tav.jpg",
@@ -396,7 +391,7 @@
       "description": "ITV KIKI 3.0 ",
       "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/8.0/itvkiki.28-8.apk"
     },
-   {
+    {
       "title": "NETBOX Karaoke",
       "category": "Ứng Dụng TAV",
       "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logo-smart-karaoke.png",
@@ -406,7 +401,6 @@
       "description": " ",
       "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.0.21/net_karaoke_box_1.0.21_release.apk"
     },
-    
     {
       "title": "LeanKeyboard",
       "category": "Tiện ích",
@@ -466,5 +460,5 @@
       "description": "Google For Android TV ",
       "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/7.9/Google.7.9.20231101.2.com.google.android.katniss.apk"
     }
-    ]
+  ]
 }
