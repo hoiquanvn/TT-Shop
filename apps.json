@@ -322,14 +322,14 @@
       "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/4.0/HongTV.5.5.2.com.example.hongtv.apk"
     },
     {
-      "title": "Tình Là gì",
+      "title": "Kien Player",
       "category": "Tivi Ngoại Tuyến",
       "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logo-tlg.png",
       "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidunng.png",
       "packageName": "com.sports.tv",
       "versionCode": "4.0",
       "description": "Xem Bóng Đá Miễn Phí",
-      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1/TinhLaGi.apk"
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1/kienplayer.apk"
     },
     {
       "title": "Ezviz TV",
