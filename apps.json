@@ -181,8 +181,8 @@
       "category": "Phim Ảnh",
       "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logorophim.jpg",
       "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidungcobephim.png",
-      "packageName": "com.tv.rophimm",
-      "versionCode": "3.0",
+      "packageName": "com.cobe.cobetv",
+      "versionCode": "1.0.41",
       "description": "Xem Phim Miễn Phí",
       "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.0/CoBE.Phim.apk"
     },
@@ -330,6 +330,16 @@
       "versionCode": "4.0",
       "description": "Xem Bóng Đá Miễn Phí",
       "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1/kienplayer.apk"
+    },
+    {
+      "title": "Doge Football",
+      "category": "Tivi Ngoại Tuyến",
+      "iconUrl": "https://github.com/hoiquanvn/TT-Shop/blob/main/images/logo%20fooball.png",
+      "imageUrl": "https://github.com/hoiquanvn/TT-Shop/blob/main/images/noidung%20fooball.png",
+      "packageName": "DogeFootball.tv",
+      "versionCode": "1.7",
+      "description": "Xem Bóng Đá Miễn Phí",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.7/DogeFoothball.apk"
     },
     {
       "title": "Ezviz TV",
